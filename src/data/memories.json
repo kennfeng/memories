@@ -1,0 +1,84 @@
+[
+  {
+    "id": "mem-01",
+    "type": "image",
+    "title": "Tokyo Golden Hour",
+    "date": "July 12, 2025",
+    "url": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200",
+    "duration": 5000,
+    "theme": { "primary": "#ff9e00", "secondary": "#240046", "text": "#ffffff", "surface": "rgba(36, 0, 70, 0.8)" }
+  },
+  {
+    "id": "mem-02",
+    "type": "image",
+    "title": "Nordic Cabin",
+    "date": "December 24, 2025",
+    "url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200",
+    "duration": 6000,
+    "theme": { "primary": "#00b4d8", "secondary": "#03045e", "text": "#f8f9fa", "surface": "rgba(3, 4, 94, 0.7)" }
+  },
+  {
+    "id": "mem-04",
+    "type": "image",
+    "title": "Alpine Peak",
+    "date": "January 10, 2025",
+    "url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200",
+    "duration": 5000,
+    "theme": { "primary": "#8d99ae", "secondary": "#2b2d42", "text": "#edf2f4", "surface": "rgba(43, 45, 66, 0.8)" }
+  },
+  {
+    "id": "mem-05",
+    "type": "image",
+    "title": "Desert Bloom",
+    "date": "March 22, 2025",
+    "url": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1200",
+    "duration": 6000,
+    "theme": { "primary": "#fb8500", "secondary": "#023047", "text": "#ffb703", "surface": "rgba(2, 48, 71, 0.75)" }
+  },
+  {
+    "id": "mem-06",
+    "type": "image",
+    "title": "Ocean Breeze",
+    "date": "August 05, 2025",
+    "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200",
+    "duration": 5000,
+    "theme": { "primary": "#48cae4", "secondary": "#0077b6", "text": "#ffffff", "surface": "rgba(0, 119, 182, 0.8)" }
+  },
+  {
+    "id": "mem-07",
+    "type": "image",
+    "title": "Forest Path",
+    "date": "September 18, 2025",
+    "url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200",
+    "duration": 7000,
+    "theme": { "primary": "#70e000", "secondary": "#004b23", "text": "#ccff33", "surface": "rgba(0, 75, 35, 0.8)" }
+  },
+  {
+    "id": "mem-08",
+    "type": "image",
+    "title": "City Lights",
+    "date": "November 11, 2025",
+    "url": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200",
+    "duration": 6000,
+    "theme": { "primary": "#caf0f8", "secondary": "#03045e", "text": "#90e0ef", "surface": "rgba(3, 4, 94, 0.9)" }
+  },
+  {
+    "id": "mem-09",
+    "type": "image",
+    "title": "Autumn Gold",
+    "date": "October 30, 2025",
+    "url": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200",
+    "duration": 6000,
+    "theme": { "primary": "#d00000", "secondary": "#370617", "text": "#ffba08", "surface": "rgba(55, 6, 23, 0.85)" }
+  },
+  {
+    "id": "mem-10",
+    "type": "image",
+    "title": "Arctic Silence",
+    "date": "February 14, 2025",
+    "url": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1200",
+    "duration": 6000,
+    "theme": { "primary": "#ade8f4", "secondary": "#023e8a", "text": "#ffffff", "surface": "rgba(2, 62, 138, 0.7)" }
+  }
+  
+]

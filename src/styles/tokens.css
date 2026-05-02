@@ -1,0 +1,15 @@
+:root {
+    /* global design tokens */
+    --font-main: 'Inter', system-ui, --apple-system, sans-serif;
+    --radius-circle: 50%;
+    --radius-ui: 1.5rem;
+    --transition-smooth: 0.6s cubic-bezier(0.2, 1, 0.4, 1);
+    --spacing-fluid: clamp(1rem, 5vw, 3rem);
+
+    --theme-primary: #5f67ff;
+    --theme-secondary: #232323;
+    --theme-text: white;
+    --theme-surface: rgba(255, 255, 255, 0.1);
+
+    --theme-gradient: linear-gradient(135deg, var(--theme-secondary) 0%, var(--theme-primary));
+}

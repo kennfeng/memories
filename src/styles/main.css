@@ -1,0 +1,40 @@
+@import './tokens.css';
+
+/* reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--theme-secondary);
+  color: var(--theme-text);
+  overflow: hidden;
+  transition: background-color var(--transition-smooth);
+  /* chrome, safari, ios */
+  -webkit-font-smoothing: antialiased;
+  /* firefox */
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: var(--theme-gradient);  
+
+  &:has(.story-viewer-overlay) {
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      z-index: 5;
+    }
+  }
+}
